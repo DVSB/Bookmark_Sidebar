@@ -23,7 +23,7 @@
     "html-minifier": "^4.0.0",
     "jsonminify": "^0.4.2",
     "sass": "^1.66.1",
-    "npm-check-updates": "^16.13.3",
+    "npm-check-updates": "^23.1.1",
     "read-file": "^0.2.0",
     "terser": "^5.19.4",
     "zip-dir": "^2.0.0"
